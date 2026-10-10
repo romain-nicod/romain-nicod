@@ -15,11 +15,8 @@ livrent ensemble. Je gouverne mon propre travail de cette façon avant de le
 vendre à qui que ce soit. Des règles écrites, une échelle de destructivité qui
 décide de ce qui exige une sauvegarde et de ce qui exige un second regard, un
 registre de demandes par projet où une ligne ne se coche qu'une fois son
-résultat vérifié. Les dépôts ci-dessous sont cette méthode, publiée en entier.
+résultat vérifié. Les dépôts ci-dessous en sont la partie publique.
 
-- 📐 [kickoff](https://github.com/romain-nicod/kickoff) porte les règles
-  elles-mêmes : règles d'or, definition of ready et of done, hygiène du code,
-  traitement des secrets. Ouvrez-les avant de me croire sur parole.
 - 🧰 [claude-pm-skills](https://github.com/romain-nicod/claude-pm-skills),
   c'est le travail lui-même rendu exécutable : auditer une idée avant que
   quiconque la construise, tenir un backlog à son test d'admission, rédiger un
@@ -36,16 +33,15 @@ résultat vérifié. Les dépôts ci-dessous sont cette méthode, publiée en en
 
 | Dépôt | Ce que c'est |
 |---|---|
-| [kickoff](https://github.com/romain-nicod/kickoff) | Un kit de démarrage de projet : documents de méthode, échafaudage GitHub, et des scripts qui transforment une spécification en board rempli |
 | [claude-pm-skills](https://github.com/romain-nicod/claude-pm-skills) | Cinq skills Claude qui font du travail de chef de projet et de product manager, chacune vous demandant votre contexte au lieu de transporter celui de quelqu'un d'autre |
 | [skill-forge](https://github.com/romain-nicod/skill-forge) | Le générateur de skills Claude derrière [forge.ai-gmented.pm](https://forge.ai-gmented.pm). Statique, bilingue, sans backend |
 | [rails-ready](https://github.com/romain-nicod/rails-ready) | Un template d'application Rails 8 qui commence là où un projet commence vraiment |
 | [vibecoding-fasttracker](https://github.com/romain-nicod/vibecoding-fasttracker) | Un kit de passation qui apprend à l'IA d'un débutant à tenir la méthode pendant qu'elle écrit le code |
 | [ereader-reencode](https://github.com/romain-nicod/ereader-reencode) | Réencode les livres illustrés pour qu'une liseuse E Ink tourne les pages sans ramer. Celui qui est là pour lui-même |
 
-Les six sont sous CC BY 4.0 : réutilisez, adaptez, vendez ce que vous en tirez,
-et gardez le crédit visible. C'est la méthode que je remettrais à un client,
-publiée intégralement.
+Les cinq sont sous CC BY 4.0 : réutilisez, adaptez, vendez ce que vous en tirez,
+et gardez le crédit visible. C'est la partie publique de la méthode que je
+remettrais à un client.
 
 ### Ailleurs
 
