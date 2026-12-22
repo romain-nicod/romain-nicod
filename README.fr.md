@@ -39,9 +39,11 @@ résultat vérifié. Les dépôts ci-dessous en sont la partie publique.
 | [vibecoding-fasttracker](https://github.com/romain-nicod/vibecoding-fasttracker) | Un kit de passation qui apprend à l'IA d'un débutant à tenir la méthode pendant qu'elle écrit le code |
 | [ereader-reencode](https://github.com/romain-nicod/ereader-reencode) | Réencode les livres illustrés pour qu'une liseuse E Ink tourne les pages sans ramer. Celui qui est là pour lui-même |
 
-Les cinq sont sous CC BY 4.0 : réutilisez, adaptez, vendez ce que vous en tirez,
-et gardez le crédit visible. C'est la partie publique de la méthode que je
-remettrais à un client.
+Chaque dépôt dit sa licence dans son fichier `LICENSE`. claude-pm-skills et
+vibecoding-fasttracker sont sous CC BY-SA 4.0 : réutilisez, adaptez, vendez ce
+que vous en tirez, partagez vos adaptations aux mêmes conditions, et gardez le
+crédit visible. C'est la partie publique de la méthode que je remettrais à un
+client.
 
 ### Ailleurs
 

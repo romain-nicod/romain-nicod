@@ -1,8 +1,50 @@
 Romain Nicod, profile README
 Copyright (c) 2026 Romain Nicod
 
-This work is licensed under the Creative Commons Attribution 4.0
-International License. The full text is in LICENSE, and a summary is at
-https://creativecommons.org/licenses/by/4.0/
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0). The legal code is in LICENSE, and a
+summary is at https://creativecommons.org/licenses/by-sa/4.0/
 
-Every public repository on this account carries the same licence.
+WHAT THE LICENCES PROTECT
+-------------------------
+Each repository on this account carries its own licence, in its own
+LICENSE; this one covers this repository only.
+
+Reciprocity: whoever shares an adapted version of this work shares it on the
+same terms (CC BY-SA 4.0), with credit to the original.
+
+WHAT THEY DO NOT PROTECT
+------------------------
+Reading by an AI. A licence does not stop a model from reading public text,
+and nothing here pretends otherwise.
+
+PUBLICATION
+-----------
+The work is shared by stages, through the stage gates: a part is published
+when its gate is passed, not before. Visibility never changes the licence.
+
+CREDIT
+------
+The licence asks for credit. It is satisfied by keeping a line such as:
+
+  Based on the Romain Nicod profile README by Romain Nicod
+  (https://github.com/romain-nicod/romain-nicod), licensed under CC BY-SA 4.0.
+
+Keep it where a reader will see it: in the README of the work that reuses
+this one, or in the file itself. A credit buried in a commit message does
+not satisfy the licence.
+
+If you modify this work, say so, so that nobody attributes your changes to
+the original.
+
+EARLIER VERSIONS
+----------------
+Until now this repository was licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0). The last commit of the
+default branch under that licence is 5e114683f1e6c757e31ee596d992ae0fbc96abce. Every version up to
+and including that commit stays under CC BY 4.0 as released. The new terms
+(CC BY-SA 4.0) start at the commit that changes them.
+
+THIRD-PARTY MATERIAL
+--------------------
+None is reproduced here; anything cited is linked.
