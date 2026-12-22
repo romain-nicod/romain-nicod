@@ -38,9 +38,11 @@ method.
 | [vibecoding-fasttracker](https://github.com/romain-nicod/vibecoding-fasttracker) | A handover kit that teaches a beginner's AI to hold the method while it writes the code |
 | [ereader-reencode](https://github.com/romain-nicod/ereader-reencode) | Re-encodes illustrated books so an E Ink reader turns pages without stalling. The one that is here for its own sake |
 
-All five are CC BY 4.0: reuse them, adapt them, sell what you build with them,
-and keep the credit visible. They are the public part of the method I would
-hand a client.
+Each repository states its own licence in its `LICENSE` file.
+claude-pm-skills and vibecoding-fasttracker are CC BY-SA 4.0: reuse them,
+adapt them, sell what you build with them, share your adaptations on the same
+terms, and keep the credit visible. They are the public part of the method I
+would hand a client.
 
 ### Elsewhere
 
